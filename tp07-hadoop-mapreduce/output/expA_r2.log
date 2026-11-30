@@ -1,0 +1,81 @@
+packageJobJar: [/tmp/hadoop-unjar15442004320455410274/] [] /tmp/streamjob14007457627268558836.jar tmpDir=null
+2026-11-30 19:30:25,222 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-11-30 19:30:25,468 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-11-30 19:30:25,734 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/aymen/.staging/job_1796058928885_0007
+2026-11-30 19:30:26,170 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-11-30 19:30:26,235 INFO mapreduce.JobSubmitter: number of splits:2
+2026-11-30 19:30:26,491 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796058928885_0007
+2026-11-30 19:30:26,492 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-11-30 19:30:26,706 INFO conf.Configuration: resource-types.xml not found
+2026-11-30 19:30:26,707 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-11-30 19:30:26,792 INFO impl.YarnClientImpl: Submitted application application_1796058928885_0007
+2026-11-30 19:30:26,829 INFO mapreduce.Job: The url to track the job: http://DESKTOP-FN76CU7.localdomain:8088/proxy/application_1796058928885_0007/
+2026-11-30 19:30:26,831 INFO mapreduce.Job: Running job: job_1796058928885_0007
+2026-11-30 19:30:34,976 INFO mapreduce.Job: Job job_1796058928885_0007 running in uber mode : false
+2026-11-30 19:30:34,981 INFO mapreduce.Job:  map 0% reduce 0%
+2026-11-30 19:30:43,195 INFO mapreduce.Job:  map 100% reduce 0%
+2026-11-30 19:30:50,322 INFO mapreduce.Job:  map 100% reduce 50%
+2026-11-30 19:30:52,359 INFO mapreduce.Job:  map 100% reduce 100%
+2026-11-30 19:30:54,439 INFO mapreduce.Job: Job job_1796058928885_0007 completed successfully
+2026-11-30 19:30:54,555 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=159
+		FILE: Number of bytes written=1118988
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=1228
+		HDFS: Number of bytes written=43
+		HDFS: Number of read operations=16
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=4
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Launched map tasks=2
+		Launched reduce tasks=2
+		Data-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=11152
+		Total time spent by all reduces in occupied slots (ms)=11923
+		Total time spent by all map tasks (ms)=11152
+		Total time spent by all reduce tasks (ms)=11923
+		Total vcore-milliseconds taken by all map tasks=11152
+		Total vcore-milliseconds taken by all reduce tasks=11923
+		Total megabyte-milliseconds taken by all map tasks=11419648
+		Total megabyte-milliseconds taken by all reduce tasks=12209152
+	Map-Reduce Framework
+		Map input records=13
+		Map output records=9
+		Map output bytes=129
+		Map output materialized bytes=171
+		Input split bytes=226
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=3
+		Reduce shuffle bytes=171
+		Reduce input records=9
+		Reduce output records=3
+		Spilled Records=18
+		Shuffled Maps =4
+		Failed Shuffles=0
+		Merged Map outputs=4
+		GC time elapsed (ms)=265
+		CPU time spent (ms)=4250
+		Physical memory (bytes) snapshot=1034039296
+		Virtual memory (bytes) snapshot=10924056576
+		Total committed heap usage (bytes)=713031680
+		Peak Map Physical memory (bytes)=284962816
+		Peak Map Virtual memory (bytes)=2729406464
+		Peak Reduce Physical memory (bytes)=248012800
+		Peak Reduce Virtual memory (bytes)=2741288960
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=1002
+	File Output Format Counters 
+		Bytes Written=43
+2026-11-30 19:30:54,555 INFO streaming.StreamJob: Output directory: /user/aymen/tp07/department-counts-r2
